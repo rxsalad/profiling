@@ -1,0 +1,3804 @@
+ {
+    "schemaVersion": 1,
+    "deviceProperties": [],
+    
+      "trace_id": "10E291727D21436DA937A24B5EA5CC99",
+      "with_stack": 1,
+      "host_name": "nuc",
+    "displayTimeUnit": "ms",
+    "baseTimeNanoseconds": 1790857026000000000,
+    "traceEvents": [
+    
+  {
+    "ph": "M",
+    "name": "process_name",
+    "ts": 2032486213069.393,
+    "pid": 1766438,
+    "tid": 0,
+    "args": {
+      "name": "python3"
+    }
+  },
+  {
+    "ph": "M",
+    "name": "process_labels",
+    "ts": 2032486213069.393,
+    "pid": 1766438,
+    "tid": 0,
+    "args": {
+      "labels": "CPU"
+    }
+  },
+  {
+    "ph": "M",
+    "name": "process_sort_index",
+    "ts": 2032486213069.393,
+    "pid": 1766438,
+    "tid": 0,
+    "args": {
+      "sort_index": 1766438
+    }
+  },
+  {
+    "ph": "M",
+    "name": "thread_name",
+    "ts": 2032486213069.393,
+    "pid": 1766438,
+    "tid": 1766438,
+    "args": {
+      "name": "thread 1766438 (python3)"
+    }
+  },
+  {
+    "ph": "M",
+    "name": "thread_sort_index",
+    "ts": 2032486213069.393,
+    "pid": 1766438,
+    "tid": 1766438,
+    "args": {
+      "sort_index": 1766438
+    }
+  },
+  {
+    "ph": "M",
+    "name": "thread_name",
+    "ts": 2032486213069.393,
+    "pid": 1766438,
+    "tid": 1766438,
+    "args": {
+      "name": "thread 1766438 (python3)"
+    }
+  },
+  {
+    "ph": "M",
+    "name": "thread_sort_index",
+    "ts": 2032486213069.393,
+    "pid": 1766438,
+    "tid": 1766438,
+    "args": {
+      "sort_index": 1766438
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "user_annotation",
+    "name": "ProfilerStep#2",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213221.458,
+    "dur": 631.062
+    ,
+    "args": {
+      "External id": 1,"Record function id": 0, "Ev Idx": 0
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::linear",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213298.072,
+    "dur": 223.475
+    ,
+    "args": {
+      "External id": 2,"Record function id": 0, "Sequence number": 10, "Fwd thread id": 0, "Ev Idx": 1
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::t",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213302.813,
+    "dur": 12.619
+    ,
+    "args": {
+      "External id": 3,"Record function id": 0, "Sequence number": 10, "Fwd thread id": 0, "Ev Idx": 2
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::transpose",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213307.359,
+    "dur": 5.538
+    ,
+    "args": {
+      "External id": 4,"Record function id": 0, "Ev Idx": 3
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::as_strided",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213310.485,
+    "dur": 1.777
+    ,
+    "args": {
+      "External id": 5,"Record function id": 0, "Ev Idx": 4
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::addmm",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213316.707,
+    "dur": 204.140
+    ,
+    "args": {
+      "External id": 6,"Record function id": 0, "Sequence number": 11, "Fwd thread id": 0, "Ev Idx": 5
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::expand",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213326.763,
+    "dur": 1.620
+    ,
+    "args": {
+      "External id": 7,"Record function id": 0, "Ev Idx": 6
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::as_strided",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213327.693,
+    "dur": 0.548
+    ,
+    "args": {
+      "External id": 8,"Record function id": 0, "Ev Idx": 7
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::copy_",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213334.991,
+    "dur": 11.630
+    ,
+    "args": {
+      "External id": 9,"Record function id": 0, "Ev Idx": 8
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::resolve_conj",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213348.170,
+    "dur": 0.250
+    ,
+    "args": {
+      "External id": 10,"Record function id": 0, "Ev Idx": 9
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::resolve_conj",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213348.824,
+    "dur": 0.136
+    ,
+    "args": {
+      "External id": 11,"Record function id": 0, "Ev Idx": 10
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::relu",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213552.666,
+    "dur": 20.761
+    ,
+    "args": {
+      "External id": 12,"Record function id": 0, "Sequence number": 12, "Fwd thread id": 0, "Ev Idx": 11
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::clamp_min",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213555.246,
+    "dur": 15.179
+    ,
+    "args": {
+      "External id": 13,"Record function id": 0, "Ev Idx": 12
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::linear",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213594.781,
+    "dur": 198.656
+    ,
+    "args": {
+      "External id": 14,"Record function id": 0, "Sequence number": 13, "Fwd thread id": 0, "Ev Idx": 13
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::t",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213595.434,
+    "dur": 5.440
+    ,
+    "args": {
+      "External id": 15,"Record function id": 0, "Sequence number": 13, "Fwd thread id": 0, "Ev Idx": 14
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::transpose",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213597.568,
+    "dur": 2.091
+    ,
+    "args": {
+      "External id": 16,"Record function id": 0, "Ev Idx": 15
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::as_strided",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213598.492,
+    "dur": 0.912
+    ,
+    "args": {
+      "External id": 17,"Record function id": 0, "Ev Idx": 16
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::addmm",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213601.622,
+    "dur": 191.466
+    ,
+    "args": {
+      "External id": 18,"Record function id": 0, "Sequence number": 14, "Fwd thread id": 0, "Ev Idx": 17
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::expand",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213606.049,
+    "dur": 1.315
+    ,
+    "args": {
+      "External id": 19,"Record function id": 0, "Ev Idx": 18
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::as_strided",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213606.789,
+    "dur": 0.472
+    ,
+    "args": {
+      "External id": 20,"Record function id": 0, "Ev Idx": 19
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::copy_",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213608.182,
+    "dur": 9.952
+    ,
+    "args": {
+      "External id": 21,"Record function id": 0, "Ev Idx": 20
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::resolve_conj",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213618.958,
+    "dur": 0.201
+    ,
+    "args": {
+      "External id": 22,"Record function id": 0, "Ev Idx": 21
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::resolve_conj",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213619.534,
+    "dur": 0.117
+    ,
+    "args": {
+      "External id": 23,"Record function id": 0, "Ev Idx": 22
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "user_annotation",
+    "name": "ProfilerStep#3",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213906.332,
+    "dur": 505.215
+    ,
+    "args": {
+      "External id": 24,"Record function id": 0, "Ev Idx": 23
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::linear",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213933.722,
+    "dur": 189.520
+    ,
+    "args": {
+      "External id": 25,"Record function id": 0, "Sequence number": 15, "Fwd thread id": 0, "Ev Idx": 24
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::t",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213934.432,
+    "dur": 6.942
+    ,
+    "args": {
+      "External id": 26,"Record function id": 0, "Sequence number": 15, "Fwd thread id": 0, "Ev Idx": 25
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::transpose",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213937.313,
+    "dur": 2.322
+    ,
+    "args": {
+      "External id": 27,"Record function id": 0, "Ev Idx": 26
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::as_strided",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213938.265,
+    "dur": 1.059
+    ,
+    "args": {
+      "External id": 28,"Record function id": 0, "Ev Idx": 27
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::addmm",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213942.077,
+    "dur": 180.606
+    ,
+    "args": {
+      "External id": 29,"Record function id": 0, "Sequence number": 16, "Fwd thread id": 0, "Ev Idx": 28
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::expand",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213946.905,
+    "dur": 1.316
+    ,
+    "args": {
+      "External id": 30,"Record function id": 0, "Ev Idx": 29
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::as_strided",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213947.737,
+    "dur": 0.364
+    ,
+    "args": {
+      "External id": 31,"Record function id": 0, "Ev Idx": 30
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::copy_",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213948.993,
+    "dur": 10.371
+    ,
+    "args": {
+      "External id": 32,"Record function id": 0, "Ev Idx": 31
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::resolve_conj",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213960.163,
+    "dur": 0.206
+    ,
+    "args": {
+      "External id": 33,"Record function id": 0, "Ev Idx": 32
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::resolve_conj",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213960.706,
+    "dur": 0.138
+    ,
+    "args": {
+      "External id": 34,"Record function id": 0, "Ev Idx": 33
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::relu",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214137.504,
+    "dur": 39.065
+    ,
+    "args": {
+      "External id": 35,"Record function id": 0, "Sequence number": 17, "Fwd thread id": 0, "Ev Idx": 34
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::clamp_min",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214139.203,
+    "dur": 34.600
+    ,
+    "args": {
+      "External id": 36,"Record function id": 0, "Ev Idx": 35
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::linear",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214189.654,
+    "dur": 190.889
+    ,
+    "args": {
+      "External id": 37,"Record function id": 0, "Sequence number": 18, "Fwd thread id": 0, "Ev Idx": 36
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::t",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214190.213,
+    "dur": 4.796
+    ,
+    "args": {
+      "External id": 38,"Record function id": 0, "Sequence number": 18, "Fwd thread id": 0, "Ev Idx": 37
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::transpose",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214192.149,
+    "dur": 1.834
+    ,
+    "args": {
+      "External id": 39,"Record function id": 0, "Ev Idx": 38
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::as_strided",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214192.955,
+    "dur": 0.785
+    ,
+    "args": {
+      "External id": 40,"Record function id": 0, "Ev Idx": 39
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::addmm",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214195.617,
+    "dur": 184.556
+    ,
+    "args": {
+      "External id": 41,"Record function id": 0, "Sequence number": 19, "Fwd thread id": 0, "Ev Idx": 40
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::expand",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214199.749,
+    "dur": 1.234
+    ,
+    "args": {
+      "External id": 42,"Record function id": 0, "Ev Idx": 41
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::as_strided",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214200.484,
+    "dur": 0.370
+    ,
+    "args": {
+      "External id": 43,"Record function id": 0, "Ev Idx": 42
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::copy_",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214201.664,
+    "dur": 6.424
+    ,
+    "args": {
+      "External id": 44,"Record function id": 0, "Ev Idx": 43
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::resolve_conj",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214208.811,
+    "dur": 0.213
+    ,
+    "args": {
+      "External id": 45,"Record function id": 0, "Ev Idx": 44
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::resolve_conj",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214209.373,
+    "dur": 0.126
+    ,
+    "args": {
+      "External id": 46,"Record function id": 0, "Ev Idx": 45
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "user_annotation",
+    "name": "ProfilerStep#4",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214451.898,
+    "dur": 490.337
+    ,
+    "args": {
+      "External id": 47,"Record function id": 0, "Ev Idx": 46
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::linear",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214478.188,
+    "dur": 197.995
+    ,
+    "args": {
+      "External id": 48,"Record function id": 0, "Sequence number": 20, "Fwd thread id": 0, "Ev Idx": 47
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::t",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214478.927,
+    "dur": 6.526
+    ,
+    "args": {
+      "External id": 49,"Record function id": 0, "Sequence number": 20, "Fwd thread id": 0, "Ev Idx": 48
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::transpose",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214481.742,
+    "dur": 2.302
+    ,
+    "args": {
+      "External id": 50,"Record function id": 0, "Ev Idx": 49
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::as_strided",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214482.802,
+    "dur": 0.990
+    ,
+    "args": {
+      "External id": 51,"Record function id": 0, "Ev Idx": 50
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::addmm",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214486.117,
+    "dur": 189.441
+    ,
+    "args": {
+      "External id": 52,"Record function id": 0, "Sequence number": 21, "Fwd thread id": 0, "Ev Idx": 51
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::expand",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214490.687,
+    "dur": 1.327
+    ,
+    "args": {
+      "External id": 53,"Record function id": 0, "Ev Idx": 52
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::as_strided",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214491.567,
+    "dur": 0.336
+    ,
+    "args": {
+      "External id": 54,"Record function id": 0, "Ev Idx": 53
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::copy_",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214492.759,
+    "dur": 9.797
+    ,
+    "args": {
+      "External id": 55,"Record function id": 0, "Ev Idx": 54
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::resolve_conj",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214503.290,
+    "dur": 0.157
+    ,
+    "args": {
+      "External id": 56,"Record function id": 0, "Ev Idx": 55
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::resolve_conj",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214503.849,
+    "dur": 0.151
+    ,
+    "args": {
+      "External id": 57,"Record function id": 0, "Ev Idx": 56
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::relu",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214690.031,
+    "dur": 19.041
+    ,
+    "args": {
+      "External id": 58,"Record function id": 0, "Sequence number": 22, "Fwd thread id": 0, "Ev Idx": 57
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::clamp_min",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214691.718,
+    "dur": 14.543
+    ,
+    "args": {
+      "External id": 59,"Record function id": 0, "Ev Idx": 58
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::linear",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214721.668,
+    "dur": 190.791
+    ,
+    "args": {
+      "External id": 60,"Record function id": 0, "Sequence number": 23, "Fwd thread id": 0, "Ev Idx": 59
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::t",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214722.215,
+    "dur": 5.015
+    ,
+    "args": {
+      "External id": 61,"Record function id": 0, "Sequence number": 23, "Fwd thread id": 0, "Ev Idx": 60
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::transpose",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214724.172,
+    "dur": 1.980
+    ,
+    "args": {
+      "External id": 62,"Record function id": 0, "Ev Idx": 61
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::as_strided",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214725.061,
+    "dur": 0.874
+    ,
+    "args": {
+      "External id": 63,"Record function id": 0, "Ev Idx": 62
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::addmm",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214727.909,
+    "dur": 184.218
+    ,
+    "args": {
+      "External id": 64,"Record function id": 0, "Sequence number": 24, "Fwd thread id": 0, "Ev Idx": 63
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::expand",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214732.066,
+    "dur": 1.231
+    ,
+    "args": {
+      "External id": 65,"Record function id": 0, "Ev Idx": 64
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::as_strided",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214732.815,
+    "dur": 0.367
+    ,
+    "args": {
+      "External id": 66,"Record function id": 0, "Ev Idx": 65
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::copy_",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214734.030,
+    "dur": 6.514
+    ,
+    "args": {
+      "External id": 67,"Record function id": 0, "Ev Idx": 66
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::resolve_conj",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214741.230,
+    "dur": 0.190
+    ,
+    "args": {
+      "External id": 68,"Record function id": 0, "Ev Idx": 67
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::resolve_conj",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214741.739,
+    "dur": 0.120
+    ,
+    "args": {
+      "External id": 69,"Record function id": 0, "Ev Idx": 68
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "03_schedule_stack.py(45): <module>",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213034.675,
+    "dur": 1942.701
+    ,
+    "args": {
+      "CallFrom": "03_schedule_stack.py:45", "Python id": 1, "Ev Idx": 69
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/profiler/profiler.py(1313): step",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213038.011,
+    "dur": 197.020
+    ,
+    "args": {
+      "CallFrom": "03_schedule_stack.py:45", "Python parent id": 1, "Python id": 2, "Ev Idx": 70
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/profiler/profiler.py(1348): _transit_action",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213041.262,
+    "dur": 108.956
+    ,
+    "args": {
+      "CallFrom": "torch/profiler/profiler.py:1313", "Python parent id": 2, "Python id": 3, "Ev Idx": 71
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/profiler/profiler.py(409): start_trace",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213042.683,
+    "dur": 106.742
+    ,
+    "args": {
+      "CallFrom": "torch/profiler/profiler.py:1348", "Python parent id": 3, "Python id": 4, "Ev Idx": 72
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/autograd/profiler.py(422): _start_trace",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213044.430,
+    "dur": 48.396
+    ,
+    "args": {
+      "CallFrom": "torch/profiler/profiler.py:409", "Python parent id": 4, "Python id": 5, "Ev Idx": 73
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in function perf_counter_ns>",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213088.891,
+    "dur": 1.301
+    ,
+    "args": {
+      "CallFrom": "torch/autograd/profiler.py:423", "Python parent id": 5, "Python id": 6, "Ev Idx": 74
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/profiler/profiler.py(639): add_metadata_json",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213099.018,
+    "dur": 9.236
+    ,
+    "args": {
+      "CallFrom": "torch/profiler/profiler.py:418", "Python parent id": 4, "Python id": 7, "Ev Idx": 75
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in method _add_metadata_json of pybind11_builtins.pybind11_detail_function_record_v1_system_libstdcpp_gxx_abi_1xxx_use_cxx11_abi_1 object at 0x7bbc3c496910>",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213105.988,
+    "dur": 1.997
+    ,
+    "args": {
+      "CallFrom": "torch/profiler/profiler.py:645", "Python parent id": 7, "Python id": 8, "Ev Idx": 76
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in method kineto_available of pybind11_builtins.pybind11_detail_function_record_v1_system_libstdcpp_gxx_abi_1xxx_use_cxx11_abi_1 object at 0x7bbc3c496950>",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213111.912,
+    "dur": 0.443
+    ,
+    "args": {
+      "CallFrom": "torch/profiler/profiler.py:426", "Python parent id": 4, "Python id": 9, "Ev Idx": 77
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/profiler/profiler.py(655): _get_distributed_info",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213115.648,
+    "dur": 19.629
+    ,
+    "args": {
+      "CallFrom": "torch/profiler/profiler.py:427", "Python parent id": 4, "Python id": 10, "Ev Idx": 78
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/distributed/__init__.py(18): is_available",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213120.938,
+    "dur": 3.106
+    ,
+    "args": {
+      "CallFrom": "torch/profiler/profiler.py:658", "Python parent id": 10, "Python id": 11, "Ev Idx": 79
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in function hasattr>",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213122.942,
+    "dur": 0.922
+    ,
+    "args": {
+      "CallFrom": "torch/distributed/__init__.py:29", "Python parent id": 11, "Python id": 12, "Ev Idx": 80
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/distributed/distributed_c10d.py(1952): is_initialized",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213127.006,
+    "dur": 8.056
+    ,
+    "args": {
+      "CallFrom": "torch/profiler/profiler.py:658", "Python parent id": 10, "Python id": 13, "Ev Idx": 81
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/distributed/distributed_c10d.py(1368): WORLD",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213131.147,
+    "dur": 3.548
+    ,
+    "args": {
+      "CallFrom": "torch/distributed/distributed_c10d.py:1954", "Python parent id": 13, "Python id": 14, "Ev Idx": 82
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/distributed/distributed_c10d.py(1237): default_pg",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213134.277,
+    "dur": 0.258
+    ,
+    "args": {
+      "CallFrom": "torch/distributed/distributed_c10d.py:1370", "Python parent id": 14, "Python id": 15, "Ev Idx": 83
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in function hasattr>",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213137.556,
+    "dur": 0.369
+    ,
+    "args": {
+      "CallFrom": "torch/profiler/profiler.py:434", "Python parent id": 4, "Python id": 16, "Ev Idx": 84
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in function getattr>",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213141.992,
+    "dur": 0.486
+    ,
+    "args": {
+      "CallFrom": "torch/profiler/profiler.py:437", "Python parent id": 4, "Python id": 17, "Ev Idx": 85
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in method items of dict object at 0x7bbc3a1213c0>",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213147.515,
+    "dur": 0.631
+    ,
+    "args": {
+      "CallFrom": "torch/profiler/profiler.py:452", "Python parent id": 4, "Python id": 18, "Ev Idx": 86
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<frozen _collections_abc>(792): get",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213154.138,
+    "dur": 12.094
+    ,
+    "args": {
+      "CallFrom": "torch/profiler/profiler.py:1314", "Python parent id": 2, "Python id": 19, "Ev Idx": 87
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<frozen os>(704): __getitem__",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213155.808,
+    "dur": 9.403
+    ,
+    "args": {
+      "CallFrom": "<frozen _collections_abc>:795", "Python parent id": 19, "Python id": 20, "Ev Idx": 88
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<frozen os>(786): encode",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213157.926,
+    "dur": 4.724
+    ,
+    "args": {
+      "CallFrom": "<frozen os>:706", "Python parent id": 20, "Python id": 21, "Ev Idx": 89
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in function isinstance>",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213159.076,
+    "dur": 0.207
+    ,
+    "args": {
+      "CallFrom": "<frozen os>:787", "Python parent id": 21, "Python id": 22, "Ev Idx": 90
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in method encode of str object at 0x7bbc3b3f6470>",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213161.792,
+    "dur": 0.719
+    ,
+    "args": {
+      "CallFrom": "<frozen os>:789", "Python parent id": 21, "Python id": 23, "Ev Idx": 91
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/_environment.py(4): is_fbcode",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213171.447,
+    "dur": 0.172
+    ,
+    "args": {
+      "CallFrom": "torch/profiler/profiler.py:1315", "Python parent id": 2, "Python id": 24, "Ev Idx": 92
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/autograd/profiler.py(907): __init__",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213178.328,
+    "dur": 8.448
+    ,
+    "args": {
+      "CallFrom": "torch/profiler/profiler.py:1320", "Python parent id": 2, "Python id": 25, "Ev Idx": 93
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "typing.py(396): inner",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213182.183,
+    "dur": 1.650
+    ,
+    "args": {
+      "CallFrom": "torch/autograd/profiler.py:916", "Python parent id": 25, "Python id": 26, "Ev Idx": 94
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/jit/__init__.py(129): annotate",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213186.413,
+    "dur": 0.116
+    ,
+    "args": {
+      "CallFrom": "torch/autograd/profiler.py:914", "Python parent id": 25, "Python id": 27, "Ev Idx": 95
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/autograd/profiler.py(921): __enter__",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213190.737,
+    "dur": 43.930
+    ,
+    "args": {
+      "CallFrom": "torch/profiler/profiler.py:1323", "Python parent id": 2, "Python id": 28, "Ev Idx": 96
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/_ops.py(1338): __call__",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213195.689,
+    "dur": 35.187
+    ,
+    "args": {
+      "CallFrom": "torch/autograd/profiler.py:922", "Python parent id": 28, "Python id": 29, "Ev Idx": 97
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in method _record_function_enter_new of pybind11_builtins.pybind11_detail_function_record_v1_system_libstdcpp_gxx_abi_1xxx_use_cxx11_abi_1 object at 0x7bbc3ba0df70>",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213198.548,
+    "dur": 32.138
+    ,
+    "args": {
+      "CallFrom": "torch/_ops.py:1350", "Python parent id": 29, "Python id": 30, "Ev Idx": 98
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/_jit_internal.py(104): is_scripting",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213234.165,
+    "dur": 0.151
+    ,
+    "args": {
+      "CallFrom": "torch/autograd/profiler.py:929", "Python parent id": 28, "Python id": 31, "Ev Idx": 99
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "nn.Module: Sequential_0",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213246.540,
+    "dur": 551.809
+    ,
+    "args": {
+      "CallFrom": "03_schedule_stack.py:44", "Python parent id": 1, "Python id": 32, "Python module id": 0, "Ev Idx": 100
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/nn/modules/module.py(1787): _call_impl",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213255.604,
+    "dur": 542.107
+    ,
+    "args": {
+      "CallFrom": "torch/nn/modules/module.py:1783", "Python parent id": 32, "Python id": 33, "Ev Idx": 101
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in method _get_tracing_state of pybind11_builtins.pybind11_detail_function_record_v1_system_libstdcpp_gxx_abi_1xxx_use_cxx11_abi_1 object at 0x7bbc5b382e10>",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213258.522,
+    "dur": 0.828
+    ,
+    "args": {
+      "CallFrom": "torch/nn/modules/module.py:1788", "Python parent id": 33, "Python id": 34, "Ev Idx": 102
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/nn/modules/container.py(254): forward",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213263.568,
+    "dur": 533.893
+    ,
+    "args": {
+      "CallFrom": "torch/nn/modules/module.py:1794", "Python parent id": 33, "Python id": 35, "Ev Idx": 103
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/nn/modules/container.py(246): __iter__",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213265.041,
+    "dur": 4.654
+    ,
+    "args": {
+      "CallFrom": "torch/nn/modules/container.py:258", "Python parent id": 35, "Python id": 36, "Ev Idx": 104
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in method values of dict object at 0x7bbc3a5b4a00>",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213267.636,
+    "dur": 0.437
+    ,
+    "args": {
+      "CallFrom": "torch/nn/modules/container.py:248", "Python parent id": 36, "Python id": 37, "Ev Idx": 105
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in function iter>",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213269.094,
+    "dur": 0.374
+    ,
+    "args": {
+      "CallFrom": "torch/nn/modules/container.py:248", "Python parent id": 36, "Python id": 38, "Ev Idx": 106
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "nn.Module: Linear_0",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213280.139,
+    "dur": 245.478
+    ,
+    "args": {
+      "CallFrom": "torch/nn/modules/container.py:259", "Python parent id": 35, "Python id": 39, "Python module id": 0, "Ev Idx": 107
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/nn/modules/module.py(1787): _call_impl",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213281.578,
+    "dur": 243.056
+    ,
+    "args": {
+      "CallFrom": "torch/nn/modules/module.py:1783", "Python parent id": 39, "Python id": 40, "Ev Idx": 108
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in method _get_tracing_state of pybind11_builtins.pybind11_detail_function_record_v1_system_libstdcpp_gxx_abi_1xxx_use_cxx11_abi_1 object at 0x7bbc5b382e10>",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213282.024,
+    "dur": 0.485
+    ,
+    "args": {
+      "CallFrom": "torch/nn/modules/module.py:1788", "Python parent id": 40, "Python id": 41, "Ev Idx": 109
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/nn/modules/linear.py(130): forward",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213284.910,
+    "dur": 239.084
+    ,
+    "args": {
+      "CallFrom": "torch/nn/modules/module.py:1794", "Python parent id": 40, "Python id": 42, "Ev Idx": 110
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/nn/modules/module.py(1959): __getattr__",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213287.419,
+    "dur": 0.792
+    ,
+    "args": {
+      "CallFrom": "torch/nn/modules/linear.py:134", "Python parent id": 42, "Python id": 43, "Ev Idx": 111
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/nn/modules/module.py(1959): __getattr__",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213288.896,
+    "dur": 0.271
+    ,
+    "args": {
+      "CallFrom": "torch/nn/modules/linear.py:134", "Python parent id": 42, "Python id": 44, "Ev Idx": 112
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in function linear>",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213290.288,
+    "dur": 233.462
+    ,
+    "args": {
+      "CallFrom": "torch/nn/modules/linear.py:134", "Python parent id": 42, "Python id": 45, "Ev Idx": 113
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "nn.Module: ReLU_0",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213532.100,
+    "dur": 44.699
+    ,
+    "args": {
+      "CallFrom": "torch/nn/modules/container.py:259", "Python parent id": 35, "Python id": 46, "Python module id": 0, "Ev Idx": 114
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/nn/modules/module.py(1787): _call_impl",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213533.743,
+    "dur": 42.327
+    ,
+    "args": {
+      "CallFrom": "torch/nn/modules/module.py:1783", "Python parent id": 46, "Python id": 47, "Ev Idx": 115
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in method _get_tracing_state of pybind11_builtins.pybind11_detail_function_record_v1_system_libstdcpp_gxx_abi_1xxx_use_cxx11_abi_1 object at 0x7bbc5b382e10>",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213534.388,
+    "dur": 0.860
+    ,
+    "args": {
+      "CallFrom": "torch/nn/modules/module.py:1788", "Python parent id": 47, "Python id": 48, "Ev Idx": 116
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/nn/modules/activation.py(139): forward",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213538.350,
+    "dur": 37.375
+    ,
+    "args": {
+      "CallFrom": "torch/nn/modules/module.py:1794", "Python parent id": 47, "Python id": 49, "Ev Idx": 117
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/nn/functional.py(1766): relu",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213541.068,
+    "dur": 34.292
+    ,
+    "args": {
+      "CallFrom": "torch/nn/modules/activation.py:143", "Python parent id": 49, "Python id": 50, "Ev Idx": 118
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in function _has_torch_function_unary>",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213543.126,
+    "dur": 0.407
+    ,
+    "args": {
+      "CallFrom": "torch/nn/functional.py:1772", "Python parent id": 50, "Python id": 51, "Ev Idx": 119
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in method relu of type object at 0x7bbc745ed1e0>",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213549.311,
+    "dur": 25.786
+    ,
+    "args": {
+      "CallFrom": "torch/nn/functional.py:1777", "Python parent id": 50, "Python id": 52, "Ev Idx": 120
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "nn.Module: Linear_1",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213584.794,
+    "dur": 211.718
+    ,
+    "args": {
+      "CallFrom": "torch/nn/modules/container.py:259", "Python parent id": 35, "Python id": 53, "Python module id": 1, "Ev Idx": 121
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/nn/modules/module.py(1787): _call_impl",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213586.668,
+    "dur": 209.094
+    ,
+    "args": {
+      "CallFrom": "torch/nn/modules/module.py:1783", "Python parent id": 53, "Python id": 54, "Ev Idx": 122
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in method _get_tracing_state of pybind11_builtins.pybind11_detail_function_record_v1_system_libstdcpp_gxx_abi_1xxx_use_cxx11_abi_1 object at 0x7bbc5b382e10>",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213587.328,
+    "dur": 0.608
+    ,
+    "args": {
+      "CallFrom": "torch/nn/modules/module.py:1788", "Python parent id": 54, "Python id": 55, "Ev Idx": 123
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/nn/modules/linear.py(130): forward",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213589.956,
+    "dur": 205.335
+    ,
+    "args": {
+      "CallFrom": "torch/nn/modules/module.py:1794", "Python parent id": 54, "Python id": 56, "Ev Idx": 124
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/nn/modules/module.py(1959): __getattr__",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213590.642,
+    "dur": 0.702
+    ,
+    "args": {
+      "CallFrom": "torch/nn/modules/linear.py:134", "Python parent id": 56, "Python id": 57, "Ev Idx": 125
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/nn/modules/module.py(1959): __getattr__",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213591.732,
+    "dur": 0.543
+    ,
+    "args": {
+      "CallFrom": "torch/nn/modules/linear.py:134", "Python parent id": 56, "Python id": 58, "Ev Idx": 126
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in function linear>",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213592.571,
+    "dur": 202.452
+    ,
+    "args": {
+      "CallFrom": "torch/nn/modules/linear.py:134", "Python parent id": 56, "Python id": 59, "Ev Idx": 127
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/profiler/profiler.py(1236): step",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213807.571,
+    "dur": 108.163
+    ,
+    "args": {
+      "CallFrom": "03_schedule_stack.py:45", "Python parent id": 1, "Python id": 60, "Ev Idx": 128
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/autograd/profiler.py(935): __exit__",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213811.078,
+    "dur": 46.821
+    ,
+    "args": {
+      "CallFrom": "torch/profiler/profiler.py:1241", "Python parent id": 60, "Python id": 61, "Ev Idx": 129
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/_jit_internal.py(104): is_scripting",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213812.504,
+    "dur": 0.141
+    ,
+    "args": {
+      "CallFrom": "torch/autograd/profiler.py:936", "Python parent id": 61, "Python id": 62, "Ev Idx": 130
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/_jit_internal.py(104): is_scripting",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213814.295,
+    "dur": 0.099
+    ,
+    "args": {
+      "CallFrom": "torch/autograd/profiler.py:952", "Python parent id": 61, "Python id": 63, "Ev Idx": 131
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in method __enter__ of torch._C.DisableTorchFunctionSubclass object at 0x7bbc3577a4b0>",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213820.810,
+    "dur": 0.689
+    ,
+    "args": {
+      "CallFrom": "torch/autograd/profiler.py:953", "Python parent id": 61, "Python id": 64, "Ev Idx": 132
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/_ops.py(1160): __call__",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213827.418,
+    "dur": 26.816
+    ,
+    "args": {
+      "CallFrom": "torch/autograd/profiler.py:954", "Python parent id": 61, "Python id": 65, "Ev Idx": 133
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/_ops.py(1225): _must_dispatch_in_python",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213830.172,
+    "dur": 12.276
+    ,
+    "args": {
+      "CallFrom": "torch/_ops.py:1161", "Python parent id": 65, "Python id": 66, "Ev Idx": 134
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/_ops.py(1226): <genexpr>",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213833.019,
+    "dur": 7.708
+    ,
+    "args": {
+      "CallFrom": "torch/_ops.py:1226", "Python parent id": 66, "Python id": 67, "Ev Idx": 135
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/_ops.py(1211): _contains_fake_script_object",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213835.595,
+    "dur": 4.900
+    ,
+    "args": {
+      "CallFrom": "torch/_ops.py:1226", "Python parent id": 67, "Python id": 68, "Ev Idx": 136
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in function isinstance>",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213836.585,
+    "dur": 1.091
+    ,
+    "args": {
+      "CallFrom": "torch/_ops.py:1216", "Python parent id": 68, "Python id": 69, "Ev Idx": 137
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in function isinstance>",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213838.831,
+    "dur": 0.378
+    ,
+    "args": {
+      "CallFrom": "torch/_ops.py:1218", "Python parent id": 68, "Python id": 70, "Ev Idx": 138
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in function isinstance>",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213840.100,
+    "dur": 0.227
+    ,
+    "args": {
+      "CallFrom": "torch/_ops.py:1220", "Python parent id": 68, "Python id": 71, "Ev Idx": 139
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/_ops.py(1226): <genexpr>",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213841.219,
+    "dur": 0.228
+    ,
+    "args": {
+      "CallFrom": "torch/_ops.py:1226", "Python parent id": 66, "Python id": 72, "Ev Idx": 140
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in method  of pybind11_builtins.pybind11_detail_function_record_v1_system_libstdcpp_gxx_abi_1xxx_use_cxx11_abi_1 object at 0x7bbc3ba0e070>",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213846.113,
+    "dur": 7.979
+    ,
+    "args": {
+      "CallFrom": "torch/_ops.py:1166", "Python parent id": 65, "Python id": 73, "Ev Idx": 141
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in method __exit__ of torch._C.DisableTorchFunctionSubclass object at 0x7bbc3577a4b0>",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213857.182,
+    "dur": 0.505
+    ,
+    "args": {
+      "CallFrom": "torch/autograd/profiler.py:953", "Python parent id": 61, "Python id": 74, "Ev Idx": 142
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/profiler/profiler.py(792): schedule_fn",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213863.290,
+    "dur": 2.713
+    ,
+    "args": {
+      "CallFrom": "torch/profiler/profiler.py:1248", "Python parent id": 60, "Python id": 75, "Ev Idx": 143
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in method _is_kineto_stopped of pybind11_builtins.pybind11_detail_function_record_v1_system_libstdcpp_gxx_abi_1xxx_use_cxx11_abi_1 object at 0x7bbc3c4968f0>",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213869.861,
+    "dur": 0.722
+    ,
+    "args": {
+      "CallFrom": "torch/profiler/profiler.py:1301", "Python parent id": 60, "Python id": 76, "Ev Idx": 144
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/profiler/profiler.py(1344): _transit_action",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213872.648,
+    "dur": 7.774
+    ,
+    "args": {
+      "CallFrom": "torch/profiler/profiler.py:1313", "Python parent id": 60, "Python id": 77, "Ev Idx": 145
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in method get of dict object at 0x7bbc3a705940>",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213874.598,
+    "dur": 5.520
+    ,
+    "args": {
+      "CallFrom": "torch/profiler/profiler.py:1345", "Python parent id": 77, "Python id": 78, "Ev Idx": 146
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "enum.py(1299): __hash__",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213876.615,
+    "dur": 1.942
+    ,
+    "args": {
+      "CallFrom": "torch/profiler/profiler.py:1345", "Python parent id": 78, "Python id": 79, "Ev Idx": 147
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in function hash>",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213878.072,
+    "dur": 0.353
+    ,
+    "args": {
+      "CallFrom": "enum.py:1300", "Python parent id": 79, "Python id": 80, "Ev Idx": 148
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "enum.py(1299): __hash__",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213879.052,
+    "dur": 0.509
+    ,
+    "args": {
+      "CallFrom": "torch/profiler/profiler.py:1345", "Python parent id": 78, "Python id": 81, "Ev Idx": 149
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in function hash>",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213879.322,
+    "dur": 0.131
+    ,
+    "args": {
+      "CallFrom": "enum.py:1300", "Python parent id": 81, "Python id": 82, "Ev Idx": 150
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<frozen _collections_abc>(792): get",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213882.310,
+    "dur": 5.962
+    ,
+    "args": {
+      "CallFrom": "torch/profiler/profiler.py:1314", "Python parent id": 60, "Python id": 83, "Ev Idx": 151
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<frozen os>(704): __getitem__",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213882.834,
+    "dur": 4.529
+    ,
+    "args": {
+      "CallFrom": "<frozen _collections_abc>:795", "Python parent id": 83, "Python id": 84, "Ev Idx": 152
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<frozen os>(786): encode",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213883.556,
+    "dur": 1.592
+    ,
+    "args": {
+      "CallFrom": "<frozen os>:706", "Python parent id": 84, "Python id": 85, "Ev Idx": 153
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in function isinstance>",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213883.811,
+    "dur": 0.202
+    ,
+    "args": {
+      "CallFrom": "<frozen os>:787", "Python parent id": 85, "Python id": 86, "Ev Idx": 154
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in method encode of str object at 0x7bbc3b3f6470>",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213884.509,
+    "dur": 0.480
+    ,
+    "args": {
+      "CallFrom": "<frozen os>:789", "Python parent id": 85, "Python id": 87, "Ev Idx": 155
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/_environment.py(4): is_fbcode",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213889.692,
+    "dur": 0.140
+    ,
+    "args": {
+      "CallFrom": "torch/profiler/profiler.py:1315", "Python parent id": 60, "Python id": 88, "Ev Idx": 156
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/autograd/profiler.py(907): __init__",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213892.833,
+    "dur": 3.752
+    ,
+    "args": {
+      "CallFrom": "torch/profiler/profiler.py:1320", "Python parent id": 60, "Python id": 89, "Ev Idx": 157
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "typing.py(396): inner",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213894.320,
+    "dur": 1.089
+    ,
+    "args": {
+      "CallFrom": "torch/autograd/profiler.py:916", "Python parent id": 89, "Python id": 90, "Ev Idx": 158
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/jit/__init__.py(129): annotate",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213896.238,
+    "dur": 0.126
+    ,
+    "args": {
+      "CallFrom": "torch/autograd/profiler.py:914", "Python parent id": 89, "Python id": 91, "Ev Idx": 159
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/autograd/profiler.py(921): __enter__",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213898.343,
+    "dur": 17.107
+    ,
+    "args": {
+      "CallFrom": "torch/profiler/profiler.py:1323", "Python parent id": 60, "Python id": 92, "Ev Idx": 160
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/_ops.py(1338): __call__",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213900.550,
+    "dur": 12.900
+    ,
+    "args": {
+      "CallFrom": "torch/autograd/profiler.py:922", "Python parent id": 92, "Python id": 93, "Ev Idx": 161
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in method _record_function_enter_new of pybind11_builtins.pybind11_detail_function_record_v1_system_libstdcpp_gxx_abi_1xxx_use_cxx11_abi_1 object at 0x7bbc3ba0df70>",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213901.100,
+    "dur": 12.215
+    ,
+    "args": {
+      "CallFrom": "torch/_ops.py:1350", "Python parent id": 93, "Python id": 94, "Ev Idx": 162
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/_jit_internal.py(104): is_scripting",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213915.051,
+    "dur": 0.139
+    ,
+    "args": {
+      "CallFrom": "torch/autograd/profiler.py:929", "Python parent id": 92, "Python id": 95, "Ev Idx": 163
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "nn.Module: Sequential_0",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213918.434,
+    "dur": 466.271
+    ,
+    "args": {
+      "CallFrom": "03_schedule_stack.py:44", "Python parent id": 1, "Python id": 96, "Python module id": 0, "Ev Idx": 164
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/nn/modules/module.py(1787): _call_impl",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213919.903,
+    "dur": 464.214
+    ,
+    "args": {
+      "CallFrom": "torch/nn/modules/module.py:1783", "Python parent id": 96, "Python id": 97, "Ev Idx": 165
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in method _get_tracing_state of pybind11_builtins.pybind11_detail_function_record_v1_system_libstdcpp_gxx_abi_1xxx_use_cxx11_abi_1 object at 0x7bbc5b382e10>",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213920.439,
+    "dur": 0.469
+    ,
+    "args": {
+      "CallFrom": "torch/nn/modules/module.py:1788", "Python parent id": 97, "Python id": 98, "Ev Idx": 166
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/nn/modules/container.py(254): forward",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213922.631,
+    "dur": 461.225
+    ,
+    "args": {
+      "CallFrom": "torch/nn/modules/module.py:1794", "Python parent id": 97, "Python id": 99, "Ev Idx": 167
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/nn/modules/container.py(246): __iter__",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213923.113,
+    "dur": 1.889
+    ,
+    "args": {
+      "CallFrom": "torch/nn/modules/container.py:258", "Python parent id": 99, "Python id": 100, "Ev Idx": 168
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in method values of dict object at 0x7bbc3a5b4a00>",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213923.634,
+    "dur": 0.411
+    ,
+    "args": {
+      "CallFrom": "torch/nn/modules/container.py:248", "Python parent id": 100, "Python id": 101, "Ev Idx": 169
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in function iter>",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213924.358,
+    "dur": 0.379
+    ,
+    "args": {
+      "CallFrom": "torch/nn/modules/container.py:248", "Python parent id": 100, "Python id": 102, "Ev Idx": 170
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "nn.Module: Linear_0",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213926.011,
+    "dur": 200.504
+    ,
+    "args": {
+      "CallFrom": "torch/nn/modules/container.py:259", "Python parent id": 99, "Python id": 103, "Python module id": 0, "Ev Idx": 171
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/nn/modules/module.py(1787): _call_impl",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213926.960,
+    "dur": 198.757
+    ,
+    "args": {
+      "CallFrom": "torch/nn/modules/module.py:1783", "Python parent id": 103, "Python id": 104, "Ev Idx": 172
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in method _get_tracing_state of pybind11_builtins.pybind11_detail_function_record_v1_system_libstdcpp_gxx_abi_1xxx_use_cxx11_abi_1 object at 0x7bbc5b382e10>",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213927.239,
+    "dur": 0.268
+    ,
+    "args": {
+      "CallFrom": "torch/nn/modules/module.py:1788", "Python parent id": 104, "Python id": 105, "Ev Idx": 173
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/nn/modules/linear.py(130): forward",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213928.637,
+    "dur": 196.553
+    ,
+    "args": {
+      "CallFrom": "torch/nn/modules/module.py:1794", "Python parent id": 104, "Python id": 106, "Ev Idx": 174
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/nn/modules/module.py(1959): __getattr__",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213929.290,
+    "dur": 0.592
+    ,
+    "args": {
+      "CallFrom": "torch/nn/modules/linear.py:134", "Python parent id": 106, "Python id": 107, "Ev Idx": 175
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/nn/modules/module.py(1959): __getattr__",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213930.290,
+    "dur": 0.264
+    ,
+    "args": {
+      "CallFrom": "torch/nn/modules/linear.py:134", "Python parent id": 106, "Python id": 108, "Ev Idx": 176
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in function linear>",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486213930.863,
+    "dur": 194.086
+    ,
+    "args": {
+      "CallFrom": "torch/nn/modules/linear.py:134", "Python parent id": 106, "Python id": 109, "Ev Idx": 177
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "nn.Module: ReLU_0",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214128.948,
+    "dur": 50.719
+    ,
+    "args": {
+      "CallFrom": "torch/nn/modules/container.py:259", "Python parent id": 99, "Python id": 110, "Python module id": 0, "Ev Idx": 178
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/nn/modules/module.py(1787): _call_impl",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214130.311,
+    "dur": 48.767
+    ,
+    "args": {
+      "CallFrom": "torch/nn/modules/module.py:1783", "Python parent id": 110, "Python id": 111, "Ev Idx": 179
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in method _get_tracing_state of pybind11_builtins.pybind11_detail_function_record_v1_system_libstdcpp_gxx_abi_1xxx_use_cxx11_abi_1 object at 0x7bbc5b382e10>",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214130.856,
+    "dur": 0.746
+    ,
+    "args": {
+      "CallFrom": "torch/nn/modules/module.py:1788", "Python parent id": 111, "Python id": 112, "Ev Idx": 180
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/nn/modules/activation.py(139): forward",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214132.966,
+    "dur": 45.756
+    ,
+    "args": {
+      "CallFrom": "torch/nn/modules/module.py:1794", "Python parent id": 111, "Python id": 113, "Ev Idx": 181
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/nn/functional.py(1766): relu",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214133.912,
+    "dur": 44.522
+    ,
+    "args": {
+      "CallFrom": "torch/nn/modules/activation.py:143", "Python parent id": 113, "Python id": 114, "Ev Idx": 182
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in function _has_torch_function_unary>",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214134.174,
+    "dur": 0.341
+    ,
+    "args": {
+      "CallFrom": "torch/nn/functional.py:1772", "Python parent id": 114, "Python id": 115, "Ev Idx": 183
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in method relu of type object at 0x7bbc745ed1e0>",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214135.255,
+    "dur": 42.927
+    ,
+    "args": {
+      "CallFrom": "torch/nn/functional.py:1777", "Python parent id": 114, "Python id": 116, "Ev Idx": 184
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "nn.Module: Linear_1",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214182.270,
+    "dur": 200.933
+    ,
+    "args": {
+      "CallFrom": "torch/nn/modules/container.py:259", "Python parent id": 99, "Python id": 117, "Python module id": 1, "Ev Idx": 185
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/nn/modules/module.py(1787): _call_impl",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214183.409,
+    "dur": 199.207
+    ,
+    "args": {
+      "CallFrom": "torch/nn/modules/module.py:1783", "Python parent id": 117, "Python id": 118, "Ev Idx": 186
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in method _get_tracing_state of pybind11_builtins.pybind11_detail_function_record_v1_system_libstdcpp_gxx_abi_1xxx_use_cxx11_abi_1 object at 0x7bbc5b382e10>",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214183.861,
+    "dur": 0.423
+    ,
+    "args": {
+      "CallFrom": "torch/nn/modules/module.py:1788", "Python parent id": 118, "Python id": 119, "Ev Idx": 187
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/nn/modules/linear.py(130): forward",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214185.574,
+    "dur": 196.565
+    ,
+    "args": {
+      "CallFrom": "torch/nn/modules/module.py:1794", "Python parent id": 118, "Python id": 120, "Ev Idx": 188
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/nn/modules/module.py(1959): __getattr__",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214186.115,
+    "dur": 0.528
+    ,
+    "args": {
+      "CallFrom": "torch/nn/modules/linear.py:134", "Python parent id": 120, "Python id": 121, "Ev Idx": 189
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/nn/modules/module.py(1959): __getattr__",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214187.058,
+    "dur": 0.254
+    ,
+    "args": {
+      "CallFrom": "torch/nn/modules/linear.py:134", "Python parent id": 120, "Python id": 122, "Ev Idx": 190
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in function linear>",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214187.563,
+    "dur": 194.369
+    ,
+    "args": {
+      "CallFrom": "torch/nn/modules/linear.py:134", "Python parent id": 120, "Python id": 123, "Ev Idx": 191
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/profiler/profiler.py(1236): step",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214391.582,
+    "dur": 69.622
+    ,
+    "args": {
+      "CallFrom": "03_schedule_stack.py:45", "Python parent id": 1, "Python id": 124, "Ev Idx": 192
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/autograd/profiler.py(935): __exit__",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214392.434,
+    "dur": 22.587
+    ,
+    "args": {
+      "CallFrom": "torch/profiler/profiler.py:1241", "Python parent id": 124, "Python id": 125, "Ev Idx": 193
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/_jit_internal.py(104): is_scripting",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214393.384,
+    "dur": 0.134
+    ,
+    "args": {
+      "CallFrom": "torch/autograd/profiler.py:936", "Python parent id": 125, "Python id": 126, "Ev Idx": 194
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/_jit_internal.py(104): is_scripting",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214394.530,
+    "dur": 0.131
+    ,
+    "args": {
+      "CallFrom": "torch/autograd/profiler.py:952", "Python parent id": 125, "Python id": 127, "Ev Idx": 195
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in method __enter__ of torch._C.DisableTorchFunctionSubclass object at 0x7bbc3577a4b0>",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214396.259,
+    "dur": 0.404
+    ,
+    "args": {
+      "CallFrom": "torch/autograd/profiler.py:953", "Python parent id": 125, "Python id": 128, "Ev Idx": 196
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/_ops.py(1160): __call__",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214398.704,
+    "dur": 14.369
+    ,
+    "args": {
+      "CallFrom": "torch/autograd/profiler.py:954", "Python parent id": 125, "Python id": 129, "Ev Idx": 197
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/_ops.py(1225): _must_dispatch_in_python",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214399.143,
+    "dur": 6.982
+    ,
+    "args": {
+      "CallFrom": "torch/_ops.py:1161", "Python parent id": 129, "Python id": 130, "Ev Idx": 198
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/_ops.py(1226): <genexpr>",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214400.213,
+    "dur": 4.252
+    ,
+    "args": {
+      "CallFrom": "torch/_ops.py:1226", "Python parent id": 130, "Python id": 131, "Ev Idx": 199
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/_ops.py(1211): _contains_fake_script_object",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214401.255,
+    "dur": 2.985
+    ,
+    "args": {
+      "CallFrom": "torch/_ops.py:1226", "Python parent id": 131, "Python id": 132, "Ev Idx": 200
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in function isinstance>",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214401.860,
+    "dur": 0.571
+    ,
+    "args": {
+      "CallFrom": "torch/_ops.py:1216", "Python parent id": 132, "Python id": 133, "Ev Idx": 201
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in function isinstance>",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214402.898,
+    "dur": 0.380
+    ,
+    "args": {
+      "CallFrom": "torch/_ops.py:1218", "Python parent id": 132, "Python id": 134, "Ev Idx": 202
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in function isinstance>",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214403.841,
+    "dur": 0.219
+    ,
+    "args": {
+      "CallFrom": "torch/_ops.py:1220", "Python parent id": 132, "Python id": 135, "Ev Idx": 203
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/_ops.py(1226): <genexpr>",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214404.951,
+    "dur": 0.209
+    ,
+    "args": {
+      "CallFrom": "torch/_ops.py:1226", "Python parent id": 130, "Python id": 136, "Ev Idx": 204
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in method  of pybind11_builtins.pybind11_detail_function_record_v1_system_libstdcpp_gxx_abi_1xxx_use_cxx11_abi_1 object at 0x7bbc3ba0e070>",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214406.816,
+    "dur": 6.094
+    ,
+    "args": {
+      "CallFrom": "torch/_ops.py:1166", "Python parent id": 129, "Python id": 137, "Ev Idx": 205
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in method __exit__ of torch._C.DisableTorchFunctionSubclass object at 0x7bbc3577a4b0>",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214414.399,
+    "dur": 0.395
+    ,
+    "args": {
+      "CallFrom": "torch/autograd/profiler.py:953", "Python parent id": 125, "Python id": 138, "Ev Idx": 206
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/profiler/profiler.py(792): schedule_fn",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214418.018,
+    "dur": 2.920
+    ,
+    "args": {
+      "CallFrom": "torch/profiler/profiler.py:1248", "Python parent id": 124, "Python id": 139, "Ev Idx": 207
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in method _is_kineto_stopped of pybind11_builtins.pybind11_detail_function_record_v1_system_libstdcpp_gxx_abi_1xxx_use_cxx11_abi_1 object at 0x7bbc3c4968f0>",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214422.582,
+    "dur": 0.680
+    ,
+    "args": {
+      "CallFrom": "torch/profiler/profiler.py:1301", "Python parent id": 124, "Python id": 140, "Ev Idx": 208
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/profiler/profiler.py(1344): _transit_action",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214424.853,
+    "dur": 3.549
+    ,
+    "args": {
+      "CallFrom": "torch/profiler/profiler.py:1313", "Python parent id": 124, "Python id": 141, "Ev Idx": 209
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in method get of dict object at 0x7bbc3a705940>",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214425.224,
+    "dur": 2.870
+    ,
+    "args": {
+      "CallFrom": "torch/profiler/profiler.py:1345", "Python parent id": 141, "Python id": 142, "Ev Idx": 210
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "enum.py(1299): __hash__",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214425.921,
+    "dur": 0.832
+    ,
+    "args": {
+      "CallFrom": "torch/profiler/profiler.py:1345", "Python parent id": 142, "Python id": 143, "Ev Idx": 211
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in function hash>",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214426.314,
+    "dur": 0.297
+    ,
+    "args": {
+      "CallFrom": "enum.py:1300", "Python parent id": 143, "Python id": 144, "Ev Idx": 212
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "enum.py(1299): __hash__",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214427.154,
+    "dur": 0.402
+    ,
+    "args": {
+      "CallFrom": "torch/profiler/profiler.py:1345", "Python parent id": 142, "Python id": 145, "Ev Idx": 213
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in function hash>",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214427.345,
+    "dur": 0.122
+    ,
+    "args": {
+      "CallFrom": "enum.py:1300", "Python parent id": 145, "Python id": 146, "Ev Idx": 214
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<frozen _collections_abc>(792): get",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214429.773,
+    "dur": 5.419
+    ,
+    "args": {
+      "CallFrom": "torch/profiler/profiler.py:1314", "Python parent id": 124, "Python id": 147, "Ev Idx": 215
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<frozen os>(704): __getitem__",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214430.180,
+    "dur": 4.239
+    ,
+    "args": {
+      "CallFrom": "<frozen _collections_abc>:795", "Python parent id": 147, "Python id": 148, "Ev Idx": 216
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<frozen os>(786): encode",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214430.677,
+    "dur": 1.670
+    ,
+    "args": {
+      "CallFrom": "<frozen os>:706", "Python parent id": 148, "Python id": 149, "Ev Idx": 217
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in function isinstance>",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214430.899,
+    "dur": 0.151
+    ,
+    "args": {
+      "CallFrom": "<frozen os>:787", "Python parent id": 149, "Python id": 150, "Ev Idx": 218
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in method encode of str object at 0x7bbc3b3f6470>",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214431.557,
+    "dur": 0.657
+    ,
+    "args": {
+      "CallFrom": "<frozen os>:789", "Python parent id": 149, "Python id": 151, "Ev Idx": 219
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/_environment.py(4): is_fbcode",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214436.538,
+    "dur": 0.149
+    ,
+    "args": {
+      "CallFrom": "torch/profiler/profiler.py:1315", "Python parent id": 124, "Python id": 152, "Ev Idx": 220
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/autograd/profiler.py(907): __init__",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214439.497,
+    "dur": 3.631
+    ,
+    "args": {
+      "CallFrom": "torch/profiler/profiler.py:1320", "Python parent id": 124, "Python id": 153, "Ev Idx": 221
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "typing.py(396): inner",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214441.025,
+    "dur": 0.967
+    ,
+    "args": {
+      "CallFrom": "torch/autograd/profiler.py:916", "Python parent id": 153, "Python id": 154, "Ev Idx": 222
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/jit/__init__.py(129): annotate",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214442.758,
+    "dur": 0.123
+    ,
+    "args": {
+      "CallFrom": "torch/autograd/profiler.py:914", "Python parent id": 153, "Python id": 155, "Ev Idx": 223
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/autograd/profiler.py(921): __enter__",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214444.842,
+    "dur": 16.068
+    ,
+    "args": {
+      "CallFrom": "torch/profiler/profiler.py:1323", "Python parent id": 124, "Python id": 156, "Ev Idx": 224
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/_ops.py(1338): __call__",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214447.037,
+    "dur": 12.130
+    ,
+    "args": {
+      "CallFrom": "torch/autograd/profiler.py:922", "Python parent id": 156, "Python id": 157, "Ev Idx": 225
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in method _record_function_enter_new of pybind11_builtins.pybind11_detail_function_record_v1_system_libstdcpp_gxx_abi_1xxx_use_cxx11_abi_1 object at 0x7bbc3ba0df70>",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214447.530,
+    "dur": 11.475
+    ,
+    "args": {
+      "CallFrom": "torch/_ops.py:1350", "Python parent id": 157, "Python id": 158, "Ev Idx": 226
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/_jit_internal.py(104): is_scripting",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214460.538,
+    "dur": 0.122
+    ,
+    "args": {
+      "CallFrom": "torch/autograd/profiler.py:929", "Python parent id": 156, "Python id": 159, "Ev Idx": 227
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "nn.Module: Sequential_0",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214463.629,
+    "dur": 452.901
+    ,
+    "args": {
+      "CallFrom": "03_schedule_stack.py:44", "Python parent id": 1, "Python id": 160, "Python module id": 0, "Ev Idx": 228
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/nn/modules/module.py(1787): _call_impl",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214465.135,
+    "dur": 450.837
+    ,
+    "args": {
+      "CallFrom": "torch/nn/modules/module.py:1783", "Python parent id": 160, "Python id": 161, "Ev Idx": 229
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in method _get_tracing_state of pybind11_builtins.pybind11_detail_function_record_v1_system_libstdcpp_gxx_abi_1xxx_use_cxx11_abi_1 object at 0x7bbc5b382e10>",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214465.616,
+    "dur": 0.525
+    ,
+    "args": {
+      "CallFrom": "torch/nn/modules/module.py:1788", "Python parent id": 161, "Python id": 162, "Ev Idx": 230
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/nn/modules/container.py(254): forward",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214467.578,
+    "dur": 448.104
+    ,
+    "args": {
+      "CallFrom": "torch/nn/modules/module.py:1794", "Python parent id": 161, "Python id": 163, "Ev Idx": 231
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/nn/modules/container.py(246): __iter__",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214468.060,
+    "dur": 2.038
+    ,
+    "args": {
+      "CallFrom": "torch/nn/modules/container.py:258", "Python parent id": 163, "Python id": 164, "Ev Idx": 232
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in method values of dict object at 0x7bbc3a5b4a00>",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214468.780,
+    "dur": 0.382
+    ,
+    "args": {
+      "CallFrom": "torch/nn/modules/container.py:248", "Python parent id": 164, "Python id": 165, "Ev Idx": 233
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in function iter>",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214469.432,
+    "dur": 0.380
+    ,
+    "args": {
+      "CallFrom": "torch/nn/modules/container.py:248", "Python parent id": 164, "Python id": 166, "Ev Idx": 234
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "nn.Module: Linear_0",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214470.978,
+    "dur": 208.505
+    ,
+    "args": {
+      "CallFrom": "torch/nn/modules/container.py:259", "Python parent id": 163, "Python id": 167, "Python module id": 0, "Ev Idx": 235
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/nn/modules/module.py(1787): _call_impl",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214471.866,
+    "dur": 206.824
+    ,
+    "args": {
+      "CallFrom": "torch/nn/modules/module.py:1783", "Python parent id": 167, "Python id": 168, "Ev Idx": 236
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in method _get_tracing_state of pybind11_builtins.pybind11_detail_function_record_v1_system_libstdcpp_gxx_abi_1xxx_use_cxx11_abi_1 object at 0x7bbc5b382e10>",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214472.154,
+    "dur": 0.241
+    ,
+    "args": {
+      "CallFrom": "torch/nn/modules/module.py:1788", "Python parent id": 168, "Python id": 169, "Ev Idx": 237
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/nn/modules/linear.py(130): forward",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214473.419,
+    "dur": 204.730
+    ,
+    "args": {
+      "CallFrom": "torch/nn/modules/module.py:1794", "Python parent id": 168, "Python id": 170, "Ev Idx": 238
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/nn/modules/module.py(1959): __getattr__",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214474.025,
+    "dur": 0.558
+    ,
+    "args": {
+      "CallFrom": "torch/nn/modules/linear.py:134", "Python parent id": 170, "Python id": 171, "Ev Idx": 239
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/nn/modules/module.py(1959): __getattr__",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214475.015,
+    "dur": 0.270
+    ,
+    "args": {
+      "CallFrom": "torch/nn/modules/linear.py:134", "Python parent id": 170, "Python id": 172, "Ev Idx": 240
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in function linear>",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214475.539,
+    "dur": 202.315
+    ,
+    "args": {
+      "CallFrom": "torch/nn/modules/linear.py:134", "Python parent id": 170, "Python id": 173, "Ev Idx": 241
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "nn.Module: ReLU_0",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214681.886,
+    "dur": 30.075
+    ,
+    "args": {
+      "CallFrom": "torch/nn/modules/container.py:259", "Python parent id": 163, "Python id": 174, "Python module id": 0, "Ev Idx": 242
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/nn/modules/module.py(1787): _call_impl",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214683.107,
+    "dur": 28.365
+    ,
+    "args": {
+      "CallFrom": "torch/nn/modules/module.py:1783", "Python parent id": 174, "Python id": 175, "Ev Idx": 243
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in method _get_tracing_state of pybind11_builtins.pybind11_detail_function_record_v1_system_libstdcpp_gxx_abi_1xxx_use_cxx11_abi_1 object at 0x7bbc5b382e10>",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214683.637,
+    "dur": 0.649
+    ,
+    "args": {
+      "CallFrom": "torch/nn/modules/module.py:1788", "Python parent id": 175, "Python id": 176, "Ev Idx": 244
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/nn/modules/activation.py(139): forward",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214685.532,
+    "dur": 25.618
+    ,
+    "args": {
+      "CallFrom": "torch/nn/modules/module.py:1794", "Python parent id": 175, "Python id": 177, "Ev Idx": 245
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/nn/functional.py(1766): relu",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214686.584,
+    "dur": 24.292
+    ,
+    "args": {
+      "CallFrom": "torch/nn/modules/activation.py:143", "Python parent id": 177, "Python id": 178, "Ev Idx": 246
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in function _has_torch_function_unary>",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214686.831,
+    "dur": 0.385
+    ,
+    "args": {
+      "CallFrom": "torch/nn/functional.py:1772", "Python parent id": 178, "Python id": 179, "Ev Idx": 247
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in method relu of type object at 0x7bbc745ed1e0>",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214687.868,
+    "dur": 22.771
+    ,
+    "args": {
+      "CallFrom": "torch/nn/functional.py:1777", "Python parent id": 178, "Python id": 180, "Ev Idx": 248
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "nn.Module: Linear_1",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214714.616,
+    "dur": 200.412
+    ,
+    "args": {
+      "CallFrom": "torch/nn/modules/container.py:259", "Python parent id": 163, "Python id": 181, "Python module id": 1, "Ev Idx": 249
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/nn/modules/module.py(1787): _call_impl",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214715.609,
+    "dur": 198.892
+    ,
+    "args": {
+      "CallFrom": "torch/nn/modules/module.py:1783", "Python parent id": 181, "Python id": 182, "Ev Idx": 250
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in method _get_tracing_state of pybind11_builtins.pybind11_detail_function_record_v1_system_libstdcpp_gxx_abi_1xxx_use_cxx11_abi_1 object at 0x7bbc5b382e10>",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214716.015,
+    "dur": 0.406
+    ,
+    "args": {
+      "CallFrom": "torch/nn/modules/module.py:1788", "Python parent id": 182, "Python id": 183, "Ev Idx": 251
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/nn/modules/linear.py(130): forward",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214717.586,
+    "dur": 196.428
+    ,
+    "args": {
+      "CallFrom": "torch/nn/modules/module.py:1794", "Python parent id": 182, "Python id": 184, "Ev Idx": 252
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/nn/modules/module.py(1959): __getattr__",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214718.178,
+    "dur": 0.514
+    ,
+    "args": {
+      "CallFrom": "torch/nn/modules/linear.py:134", "Python parent id": 184, "Python id": 185, "Ev Idx": 253
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/nn/modules/module.py(1959): __getattr__",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214719.091,
+    "dur": 0.254
+    ,
+    "args": {
+      "CallFrom": "torch/nn/modules/linear.py:134", "Python parent id": 184, "Python id": 186, "Ev Idx": 254
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in function linear>",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214719.574,
+    "dur": 194.211
+    ,
+    "args": {
+      "CallFrom": "torch/nn/modules/linear.py:134", "Python parent id": 184, "Python id": 187, "Ev Idx": 255
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/profiler/profiler.py(1236): step",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214923.043,
+    "dur": 54.333
+    ,
+    "args": {
+      "CallFrom": "03_schedule_stack.py:45", "Python parent id": 1, "Python id": 188, "Ev Idx": 256
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/autograd/profiler.py(935): __exit__",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214923.771,
+    "dur": 21.586
+    ,
+    "args": {
+      "CallFrom": "torch/profiler/profiler.py:1241", "Python parent id": 188, "Python id": 189, "Ev Idx": 257
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/_jit_internal.py(104): is_scripting",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214924.678,
+    "dur": 0.143
+    ,
+    "args": {
+      "CallFrom": "torch/autograd/profiler.py:936", "Python parent id": 189, "Python id": 190, "Ev Idx": 258
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/_jit_internal.py(104): is_scripting",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214925.765,
+    "dur": 0.130
+    ,
+    "args": {
+      "CallFrom": "torch/autograd/profiler.py:952", "Python parent id": 189, "Python id": 191, "Ev Idx": 259
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in method __enter__ of torch._C.DisableTorchFunctionSubclass object at 0x7bbc3577a4b0>",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214927.712,
+    "dur": 0.475
+    ,
+    "args": {
+      "CallFrom": "torch/autograd/profiler.py:953", "Python parent id": 189, "Python id": 192, "Ev Idx": 260
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/_ops.py(1160): __call__",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214930.368,
+    "dur": 13.263
+    ,
+    "args": {
+      "CallFrom": "torch/autograd/profiler.py:954", "Python parent id": 189, "Python id": 193, "Ev Idx": 261
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/_ops.py(1225): _must_dispatch_in_python",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214930.769,
+    "dur": 5.927
+    ,
+    "args": {
+      "CallFrom": "torch/_ops.py:1161", "Python parent id": 193, "Python id": 194, "Ev Idx": 262
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/_ops.py(1226): <genexpr>",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214931.812,
+    "dur": 3.377
+    ,
+    "args": {
+      "CallFrom": "torch/_ops.py:1226", "Python parent id": 194, "Python id": 195, "Ev Idx": 263
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/_ops.py(1211): _contains_fake_script_object",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214932.360,
+    "dur": 2.622
+    ,
+    "args": {
+      "CallFrom": "torch/_ops.py:1226", "Python parent id": 195, "Python id": 196, "Ev Idx": 264
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in function isinstance>",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214932.966,
+    "dur": 0.440
+    ,
+    "args": {
+      "CallFrom": "torch/_ops.py:1216", "Python parent id": 196, "Python id": 197, "Ev Idx": 265
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in function isinstance>",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214933.837,
+    "dur": 0.244
+    ,
+    "args": {
+      "CallFrom": "torch/_ops.py:1218", "Python parent id": 196, "Python id": 198, "Ev Idx": 266
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in function isinstance>",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214934.584,
+    "dur": 0.219
+    ,
+    "args": {
+      "CallFrom": "torch/_ops.py:1220", "Python parent id": 196, "Python id": 199, "Ev Idx": 267
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/_ops.py(1226): <genexpr>",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214935.609,
+    "dur": 0.182
+    ,
+    "args": {
+      "CallFrom": "torch/_ops.py:1226", "Python parent id": 194, "Python id": 200, "Ev Idx": 268
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in method  of pybind11_builtins.pybind11_detail_function_record_v1_system_libstdcpp_gxx_abi_1xxx_use_cxx11_abi_1 object at 0x7bbc3ba0e070>",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214937.342,
+    "dur": 6.178
+    ,
+    "args": {
+      "CallFrom": "torch/_ops.py:1166", "Python parent id": 193, "Python id": 201, "Ev Idx": 269
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in method __exit__ of torch._C.DisableTorchFunctionSubclass object at 0x7bbc3577a4b0>",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214944.759,
+    "dur": 0.356
+    ,
+    "args": {
+      "CallFrom": "torch/autograd/profiler.py:953", "Python parent id": 189, "Python id": 202, "Ev Idx": 270
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/profiler/profiler.py(792): schedule_fn",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214948.142,
+    "dur": 2.188
+    ,
+    "args": {
+      "CallFrom": "torch/profiler/profiler.py:1248", "Python parent id": 188, "Python id": 203, "Ev Idx": 271
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in method _is_kineto_stopped of pybind11_builtins.pybind11_detail_function_record_v1_system_libstdcpp_gxx_abi_1xxx_use_cxx11_abi_1 object at 0x7bbc3c4968f0>",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214952.365,
+    "dur": 0.583
+    ,
+    "args": {
+      "CallFrom": "torch/profiler/profiler.py:1301", "Python parent id": 188, "Python id": 204, "Ev Idx": 272
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/profiler/profiler.py(1344): _transit_action",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214954.284,
+    "dur": 23.092
+    ,
+    "args": {
+      "CallFrom": "torch/profiler/profiler.py:1313", "Python parent id": 188, "Python id": 205, "Ev Idx": 273
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in method get of dict object at 0x7bbc3a705940>",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214954.655,
+    "dur": 2.953
+    ,
+    "args": {
+      "CallFrom": "torch/profiler/profiler.py:1345", "Python parent id": 205, "Python id": 206, "Ev Idx": 274
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "enum.py(1299): __hash__",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214955.333,
+    "dur": 0.748
+    ,
+    "args": {
+      "CallFrom": "torch/profiler/profiler.py:1345", "Python parent id": 206, "Python id": 207, "Ev Idx": 275
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in function hash>",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214955.660,
+    "dur": 0.280
+    ,
+    "args": {
+      "CallFrom": "enum.py:1300", "Python parent id": 207, "Python id": 208, "Ev Idx": 276
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "enum.py(1299): __hash__",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214956.519,
+    "dur": 0.427
+    ,
+    "args": {
+      "CallFrom": "torch/profiler/profiler.py:1345", "Python parent id": 206, "Python id": 209, "Ev Idx": 277
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in function hash>",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214956.716,
+    "dur": 0.140
+    ,
+    "args": {
+      "CallFrom": "enum.py:1300", "Python parent id": 209, "Python id": 210, "Ev Idx": 278
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/profiler/profiler.py(455): stop_trace",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214961.168,
+    "dur": 16.208
+    ,
+    "args": {
+      "CallFrom": "torch/profiler/profiler.py:1348", "Python parent id": 205, "Python id": 211, "Ev Idx": 279
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/autograd/profiler.py(427): __exit__",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214966.215,
+    "dur": 11.161
+    ,
+    "args": {
+      "CallFrom": "torch/profiler/profiler.py:467", "Python parent id": 211, "Python id": 212, "Ev Idx": 280
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in function perf_counter_ns>",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214968.399,
+    "dur": 0.742
+    ,
+    "args": {
+      "CallFrom": "torch/autograd/profiler.py:440", "Python parent id": 212, "Python id": 213, "Ev Idx": 281
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in method _disable_profiler of pybind11_builtins.pybind11_detail_function_record_v1_system_libstdcpp_gxx_abi_1xxx_use_cxx11_abi_1 object at 0x7bbc3c496890>",
+    "pid": 1766438,
+    "tid": 1766438,
+    "ts": 2032486214973.696,
+    "dur": 3.680
+    ,
+    "args": {
+      "CallFrom": "torch/autograd/profiler.py:442", "Python parent id": 212, "Python id": 214, "Ev Idx": 282
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "Trace",
+    "name": "PyTorch Profiler (0)",
+    "pid": "Spans",
+    "tid": "PyTorch Profiler",
+    "ts": 2032486212957.408,
+    "dur": 2019.968
+    ,
+    "args": {
+      "Op count": 0
+    }
+  },
+  {
+    "ph": "M",
+    "name": "process_sort_index",
+    "ts": 2032486212957.408,
+    "pid": "Spans",
+    "tid": 0,
+    "args": {
+      "sort_index": 536870912
+    }
+  },
+  {
+    "ph": "i",
+    
+    "s": "g",
+    "name": "Iteration Start: PyTorch Profiler",
+    "pid": "Traces",
+    "tid": "Trace PyTorch Profiler",
+    "ts": 2032486212957.408
+    
+  },
+  {
+    "ph": "i",
+    
+    "s": "g",
+    "name": "Record Window End",
+    "pid": "",
+    "tid": "",
+    "ts": 2032486215639.378
+    
+  }
+  ],"traceName": "trace-03-step5.json" }
